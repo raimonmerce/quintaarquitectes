@@ -18,7 +18,7 @@ const useStore = create<Store>((set) => ({
   setProject: (project) => set(() => ({ project })),
   landingVisible: true,
   setLandingVisible: (landingVisible) => set(() => ({ landingVisible })),
-  isMobile: window.innerWidth < 600,
+  isMobile: typeof window !== 'undefined' && window.innerWidth < 600,
   setIsMobile: (isMobile) => set(() => ({ isMobile })),
 }));
 

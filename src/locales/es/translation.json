@@ -5,6 +5,15 @@
         "type": "Tipo",
         "state": "Estado"
     },
+    "projectTypes": {
+        "public": "Público",
+        "private": "Privado"
+    },
+    "projectStates": {
+        "done": "Finalizado",
+        "in-construction": "En construcción",
+        "competition": "Concurso"
+    },
     "header": {
         "project": "Proyectos",
         "contact": "Contacto",
@@ -28,7 +37,11 @@
         "messageSubmited": "Mensaje enviado!",
         "errorSubmited": "Error al enviar mensaje"
     },
-    "projects" : {
+    "projects": {
+        "loading": "Cargando proyectos...",
+        "loadError": "No se pudieron cargar los proyectos.",
+        "empty": "Todavía no hay proyectos publicados.",
+        "notFound": "No se encontró este proyecto.",
         "urquinaona1" : {
             "name" : "Urquinaona 1",
             "location" : "Location",

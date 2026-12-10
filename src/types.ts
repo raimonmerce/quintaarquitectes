@@ -1,8 +1,9 @@
 
 export type PageType = 'project' | 'contact' | 'about' | 'none';
 
-export type ProjectState = 'Done' | 'In contruction' | 'Concurs';
- 
+export type ProjectType = 'public' | 'private';
+export type ProjectState = 'done' | 'in-construction' | 'competition';
+
 export interface Project {
     key: string;
     name: string;
@@ -11,6 +12,6 @@ export interface Project {
     images: string[];
     location: string;
     date: number;
-    type: "Public" | "Privat";
+    type: ProjectType;
     state: ProjectState;
 }

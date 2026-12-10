@@ -21,21 +21,21 @@ import menuSVG from './svg/menu.svg'
 
 const assets = {
     png: {
-        logo: logo,
-        quinta: quinta,
+        logo: logo.src,
+        quinta: quinta.src,
         background: [
-            background1,
-            background2,
-            background3,
-            background4
+            background1.src,
+            background2.src,
+            background3.src,
+            background4.src
         ],
         projects: {
             urquinaona: {
-                urquinaona1: urquinaona1,
-                urquinaona2: urquinaona2,
-                urquinaona3: urquinaona3,
-                urquinaona4: urquinaona4,
-                urquinaona5: urquinaona5
+                urquinaona1: urquinaona1.src,
+                urquinaona2: urquinaona2.src,
+                urquinaona3: urquinaona3.src,
+                urquinaona4: urquinaona4.src,
+                urquinaona5: urquinaona5.src
             }
         }
     },

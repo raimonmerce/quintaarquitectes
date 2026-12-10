@@ -5,6 +5,15 @@
         "type": "Tipus",
         "state": "Estat"
     },
+    "projectTypes": {
+        "public": "Públic",
+        "private": "Privat"
+    },
+    "projectStates": {
+        "done": "Finalitzat",
+        "in-construction": "En construcció",
+        "competition": "Concurs"
+    },
     "header": {
         "project": "Projectes",
         "contact": "Contacte",
@@ -27,7 +36,11 @@
         "messageSubmited": "Missatge Enviat!",
         "errorSubmited": "Error al enviar"
     },
-    "projects" : {
+    "projects": {
+        "loading": "Carregant projectes...",
+        "loadError": "No s'han pogut carregar els projectes.",
+        "empty": "Encara no hi ha projectes publicats.",
+        "notFound": "No s'ha trobat aquest projecte.",
         "urquinaona1" : {
             "name" : "Urquinaona 1",
             "location" : "Location",

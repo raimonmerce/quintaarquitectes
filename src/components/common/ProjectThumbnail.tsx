@@ -2,7 +2,6 @@ import type { Project } from "../../types";
 import { useNavigate } from 'react-router-dom';
 import useStore from '../../store';
 import { useEffect, useState, useRef } from 'react';
-import { useTranslation } from 'react-i18next';
 import "./ProjectThumbnail.css"
 
 type ProjectThumbnailProps = {
@@ -14,7 +13,6 @@ export default function ProjectThumbnail({project}: ProjectThumbnailProps) {
     const navigate = useNavigate();
     const [isHover, setIsHover] = useState(false);
     const [isCentered, setIsCentered] = useState(false);
-    const { t } = useTranslation();
     const ref = useRef<HTMLDivElement>(null);
 
     useEffect(() => {
@@ -64,7 +62,7 @@ export default function ProjectThumbnail({project}: ProjectThumbnailProps) {
         >
             <div className={`filter ${(isHover || isCentered) ? 'hoverede' : ''}`}/>
             <div className={`overlay ${(isHover || isCentered) ? 'hoverede' : ''}`}>
-                {t(project.name)}
+                {project.name}
             </div>
         </div>
     )

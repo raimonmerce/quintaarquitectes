@@ -1,20 +1,18 @@
 import Main from "./components/Main"
-import './App.css'
+import { useEffect } from 'react'
 
 function App() {
-
-  const rootStyles = getComputedStyle(document.documentElement);
-  const themeColor = rootStyles.getPropertyValue('--color-primary').trim();
-
-  const metaTag = document.querySelector('meta[name="theme-color"]');
-  if (metaTag && themeColor) {
-    metaTag.setAttribute('content', themeColor);
-  }
-
+  useEffect(() => {
+    const themeColor = getComputedStyle(document.documentElement)
+      .getPropertyValue('--color-primary')
+      .trim()
+    const metaTag = document.querySelector('meta[name="theme-color"]')
+    if (metaTag && themeColor) metaTag.setAttribute('content', themeColor)
+  }, [])
 
   return (
     <>
-      <Main/>
+      <Main />
     </>
   )
 }
