@@ -52,6 +52,9 @@ export default buildConfig({
       baseDir: path.resolve(dirname, 'app', '(payload)'),
     },
   },
+  auth: {
+    passwordHashIterations: 100000,
+  },
   collections: [Users, Media, Projects],
   editor: lexicalEditor(),
   localization: {
