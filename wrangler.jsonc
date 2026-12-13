@@ -7,6 +7,9 @@
   "observability": {
     "enabled": true,
   },
+  "vars": {
+    "PAYLOAD_PUBLIC_SERVER_URL": "https://quintaarquitectes.raimon-merc-gots.workers.dev",
+  },
   "assets": {
     "directory": ".open-next/assets",
     "binding": "ASSETS",

@@ -22,7 +22,7 @@ When collection schemas change, create and commit a new migration with `npm run 
 
 ## Cloudflare
 
-The Worker uses a D1 binding named `DB` and an R2 binding named `R2`. Create the resources with Wrangler (`wrangler d1 create quintaarquitectes` and `wrangler r2 bucket create quintaarquitectes-media`), then replace the D1 ID placeholder in both Wrangler configs. Set `PAYLOAD_SECRET` as a Worker secret before deployment.
+The Worker uses a D1 binding named `DB` and an R2 binding named `R2`. Create the resources with Wrangler (`wrangler d1 create quintaarquitectes` and `wrangler r2 bucket create quintaarquitectes-media`), then replace the D1 ID placeholder in both Wrangler configs. Set `PAYLOAD_SECRET` as a Worker secret before deployment. `PAYLOAD_PUBLIC_SERVER_URL` is configured as a non-secret Worker variable in `wrangler.jsonc`.
 
 Use `npm run cf:preview` for a local Worker preview and `npm run cf:deploy` to apply remote schema migrations and deploy. Cloudflare account setup and the required Workers plan are managed outside this repository.
 

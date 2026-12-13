@@ -30,6 +30,7 @@ export default buildConfig({
     locales: ['cat', 'es', 'en'],
   },
   secret,
+  serverURL: process.env.PAYLOAD_PUBLIC_SERVER_URL,
   typescript: {
     outputFile: path.resolve(process.cwd(), 'src', 'payload-types.ts'),
   },
